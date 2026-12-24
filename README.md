@@ -1,8 +1,8 @@
-# Chatterjee's ξₙ as a Feature-Selection Criterion: An Empirical Study of Accuracy, Stability, and Computational Cost
+# Chatterjee's ξₙ as a Feature-Selection Criterion: A Study of Accuracy, Stability, and Scoring Cost on a Superconductivity Benchmark
 
 This repository provides a fully reproducible implementation of the experiments presented in:
 
-> "Chatterjee's ξₙ as a Feature-Selection Criterion: An Empirical Study of Accuracy, Stability, and Computational Cost"
+> "Chatterjee's ξₙ as a Feature-Selection Criterion: A Study of Accuracy, Stability, and Scoring Cost on a Superconductivity Benchmark"
 
 It benchmarks Chatterjee's ξₙ against Distance Correlation, Mutual Information, and MIC across 48 experimental configurations and a 30-repetition stability analysis on superconductivity data.
 
@@ -170,8 +170,8 @@ python src/experiments/figures_tables.py
 @misc{ngorima2026ksaai,
   author       = {Ngorima, Tinashe},
   title        = {Chatterjee's $\xi_n$ as a Feature-Selection Criterion:
-                  An Empirical Study of Accuracy, Stability, and
-                  Computational Cost},
+                  A Study of Accuracy, Stability, and Scoring Cost
+                  on a Superconductivity Benchmark},
   year         = {2026},
   howpublished = {Zenodo},
   doi          = {10.5281/zenodo.19675803},
